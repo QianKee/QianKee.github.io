@@ -365,6 +365,12 @@
       font-size: 14px;
     }
 
+    .paper-authors {
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
     .paper-links {
       display: flex;
       flex-wrap: wrap;
@@ -498,7 +504,7 @@
     <aside class="sidebar" aria-label="个人信息" data-i18n-aria="aria.sidebar">
       <h2>Haoyu Zhou / QianK</h2>
       <p data-i18n="sidebar.role">JLU 大四 CS在读</p>
-      <p data-i18n="sidebar.research">研究方向：Visual Language Models</p>
+      <p data-i18n="sidebar.research">研究方向：Vision-Language Models</p>
       <p style="margin-bottom: 12px;">zhouhy2223@mails.jlu.edu.cn</p>
 
       <div class="social-icons">
@@ -562,12 +568,18 @@
           <article class="paper">
             <h3>Seeing Time: Benchmarking Chronological Reasoning and Shortcut Biases in Vision-Language Models</h3>
             <p data-i18n="papers.desc">面向视觉语言模型的图像时间推理 benchmark </p>
-            <p data-i18n="papers.note">独立一作 在投</p>
+            <p data-i18n="papers.note">独立一作 评审中</p>
             <div class="paper-links">
               <a href="https://arxiv.org/abs/2606.05702">Paper</a>
               <a href="https://github.com/LuoRenqiang/ChronoVision/tree/main/code" target="_blank" rel="noreferrer">Code</a>
               <a href="https://github.com/LuoRenqiang/ChronoVision" target="_blank" rel="noreferrer">Project</a>
             </div>
+          </article>
+
+          <article class="paper">
+            <h3>CAMP: Consistency-Aware MultiPath QUIC Transport for Real-Time Multimodal Streaming</h3>
+            <p class="paper-authors">Yuhong Song#, Caichong Li#, Jin Xue, Changlong Li*, Qing Li*, <strong>Haoyu Zhou</strong>, Yong Jiang</p>
+            <p>in Proceedings of IEEE Conference on Computer Communications (INFOCOM), 2027. (CCF A)</p>
           </article>
         </div>
       </section>
@@ -640,7 +652,7 @@
           'nav.friends': '友链',
           'hero.avatar': 'QianK 的头像',
           'sidebar.role': 'JLU 大四 CS在读',
-          'sidebar.research': '研究方向：Visual Language Models',
+          'sidebar.research': '研究方向：Vision-Language Models',
           'sidebar.lab': '实验室 →',
           'posts.title': '博客文章',
           'posts.desc': '文章按目录分类',
@@ -651,7 +663,7 @@
           'papers.title': '科研论文',
           'papers.more': '全部论文 →',
           'papers.desc': '面向视觉语言模型的图像时间推理 benchmark',
-          'papers.note': '独立一作 在投',
+          'papers.note': '独立一作 评审中',
           'friends.title': '友链',
         },
         en: {
@@ -664,7 +676,7 @@
           'nav.friends': 'Friends',
           'hero.avatar': "QianK's avatar",
           'sidebar.role': 'Senior-year CS undergraduate at JLU',
-          'sidebar.research': 'Research: Visual Language Models',
+          'sidebar.research': 'Research: Vision-Language Models',
           'sidebar.lab': 'Lab →',
           'posts.title': 'Blog Posts',
           'posts.desc': 'Posts by category',
@@ -675,7 +687,7 @@
           'papers.title': 'Research Papers',
           'papers.more': 'All papers →',
           'papers.desc': 'A benchmark for temporal reasoning in vision-language models',
-          'papers.note': 'Independent first author, under submission',
+          'papers.note': 'Independent first author, In Peer Review',
           'friends.title': 'Friends',
         }
       };
